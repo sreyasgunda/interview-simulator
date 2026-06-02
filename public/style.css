@@ -1,0 +1,396 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CENTER CONTAINER */
+.auth-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.auth-box {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* TITLE */
+.auth-box h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-box input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* BUTTON */
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #5a67d8;
+}
+
+/* RESULT MESSAGE */
+#result {
+  margin-top: 10px;
+  font-size: 14px;
+  color: green;
+}
+
+/* SWITCH LINK */
+.switch {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.switch span {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.switch span:hover {
+  text-decoration: underline;
+}
+/* DASHBOARD BUTTONS */
+.dashboard-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dashboard-buttons button {
+  padding: 14px;
+  font-size: 16px;
+}
+
+/* SELECT DROPDOWN */
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* QUIZ BOX */
+.quiz-box {
+  width: 420px;
+}
+
+/* OPTIONS */
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option {
+  padding: 12px;
+  border-radius: 8px;
+  background: #f1f1f1;
+  cursor: pointer;
+  text-align: left;
+}
+
+.option:hover {
+  background: #e0e7ff;
+}
+
+.option.selected {
+  background: #667eea;
+  color: white;
+}
+
+/* NAV BUTTONS */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nav-buttons button {
+  flex: 1;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* HEADER */
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #2d3748;
+  color: white;
+}
+
+/* MAIN */
+.exam-container {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+/* LEFT */
+.question-section {
+  flex: 3;
+  padding: 30px;
+}
+
+/* RIGHT PANEL */
+.palette-section {
+  flex: 1;
+  background: #edf2f7;
+  padding: 20px;
+}
+
+/* OPTIONS */
+.options {
+  margin-top: 20px;
+}
+
+.option {
+  padding: 12px;
+  margin: 10px 0;
+  background: #f1f1f1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: #e2e8f0;
+}
+
+.option.selected {
+  background: #4299e1;
+  color: white;
+}
+
+/* BUTTONS */
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  margin-right: 10px;
+  padding: 10px 15px;
+  background: #4299e1;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+
+/* PALETTE */
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.palette-btn {
+  padding: 10px;
+  text-align: center;
+  background: #cbd5e0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.palette-btn.answered {
+  background: #48bb78;
+  color: white;
+}
+
+.palette-btn.current {
+  background: #ed8936;
+  color: white;
+}
+/* ===== FIX BODY ONLY FOR EXAM PAGE ===== */
+.exam-body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: block !important;   /* override login flex */
+}
+
+/* ===== HEADER ===== */
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2d3748;
+  color: white;
+  padding: 15px 25px;
+  font-size: 18px;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.exam-container {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+/* ===== LEFT PANEL ===== */
+.question-section {
+  flex: 3;
+  padding: 40px;
+  background: #f7fafc;
+}
+
+.question-section h3 {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+/* ===== OPTIONS (EAMCET STYLE) ===== */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option {
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: white;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #edf2f7;
+}
+
+.option.selected {
+  background: #3182ce;
+  color: white;
+  border-color: #3182ce;
+}
+
+/* ===== BUTTONS ===== */
+.controls {
+  margin-top: 30px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+  background: #3182ce;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #2b6cb0;
+}
+
+/* ===== RIGHT PANEL ===== */
+.palette-section {
+  flex: 1;
+  background: #edf2f7;
+  padding: 20px;
+  border-left: 2px solid #ddd;
+}
+
+.palette-section h4 {
+  margin-bottom: 15px;
+}
+
+/* ===== QUESTION GRID ===== */
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* ===== PALETTE BUTTON ===== */
+.palette-btn {
+  padding: 10px;
+  text-align: center;
+  background: #cbd5e0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.palette-btn.answered {
+  background: #38a169;
+  color: white;
+}
+
+.palette-btn.current {
+  background: #dd6b20;
+  color: white;
+}
+.section-tabs {
+  display: flex;
+  gap: 10px;
+  margin-left: 30px;
+}
+
+.section-tabs button {
+  padding: 8px 14px;
+  border: none;
+  background: #4a5568;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.section-tabs button.active {
+  background: #ed8936;
+}

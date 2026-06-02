@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="exam-body">
+
+<div class="exam-header">
+  <h2>Interview Simulator</h2>
+
+  <div class="section-tabs">
+    <button onclick="switchSection('aptitude')" id="aptitudeTab">Aptitude</button>
+    <button onclick="switchSection('technical')" id="technicalTab">Technical</button>
+    <button onclick="switchSection('dsa')" id="dsaTab">DSA</button>
+  </div>
+
+  <div class="header-right">
+    ⏱ Time Left: <span id="timer">10:00</span>
+  </div>
+</div>
+
+
+<!-- MAIN LAYOUT -->
+<div class="exam-container">
+
+  <!-- LEFT: QUESTION -->
+  <div class="question-section">
+
+    <h3 id="question">Question text</h3>
+
+    <div id="options" class="options"></div>
+
+    <div class="controls">
+      <button onclick="prevQuestion()">Previous</button>
+      <button onclick="nextQuestion()">Next</button>
+      <button onclick="submitExam()">Submit</button>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: PALETTE -->
+  <div class="palette-section">
+
+    <h4>Questions</h4>
+    <div id="palette" class="palette-grid"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
